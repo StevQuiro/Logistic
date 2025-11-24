@@ -1,0 +1,272 @@
+/* About.module.css */
+
+.aboutSection {
+  padding: 4rem 1rem;
+  background: #ffffff;
+}
+
+@media (min-width: 1024px) {
+  .aboutSection {
+    padding: 6rem 1rem;
+  }
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding: 0 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding: 0 2rem;
+  }
+}
+
+/* Header Section */
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 1024px) {
+  .title {
+    font-size: 3rem;
+  }
+}
+
+.textGradient {
+  background: linear-gradient(to right, #f59e0b, #2563eb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: #4b5563;
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+/* Main Content Grid */
+.mainGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 4rem;
+}
+
+@media (min-width: 1024px) {
+  .mainGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Image Section */
+.imageWrapper {
+  position: relative;
+}
+
+.imageBackground {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom right, #f59e0b, #2563eb);
+  border-radius: 1rem;
+  transform: rotate(3deg);
+}
+
+.image {
+  position: relative;
+  border-radius: 1rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+/* About Content */
+.aboutContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contentItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.iconWrapper {
+  flex-shrink: 0;
+  width: 3rem;
+  height: 3rem;
+  background: #fef3c7;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  color: #d97706;
+  font-size: 1.5rem;
+}
+
+.contentText h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.75rem;
+}
+
+.contentText p {
+  color: #4b5563;
+  line-height: 1.75;
+  font-size: 1.125rem;
+}
+
+/* Cards Grid */
+.cardsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .cardsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mission Card */
+.missionCard {
+  background: linear-gradient(to bottom right, #eff6ff, #ffffff);
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  padding: 2rem;
+  border-left: 4px solid #f59e0b;
+  transition: all 0.3s ease;
+}
+
+.missionCard:hover {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.cardIcon {
+  width: 3.5rem;
+  height: 3.5rem;
+  background: #f59e0b;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1rem;
+}
+
+.cardIcon svg {
+  color: #ffffff;
+  font-size: 1.5rem;
+}
+
+.cardTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+.cardText {
+  color: #374151;
+  line-height: 1.75;
+  font-size: 1.125rem;
+}
+
+/* Vision Card */
+.visionCard {
+  background: linear-gradient(to bottom right, #fef3c7, #ffffff);
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  padding: 2rem;
+  border-left: 4px solid #2563eb;
+  transition: all 0.3s ease;
+}
+
+.visionCard:hover {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.visionCard .cardIcon {
+  background: #2563eb;
+}
+
+/* Loading State */
+.loadingContainer {
+  padding: 4rem 1rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+@media (min-width: 1024px) {
+  .loadingContainer {
+    padding: 6rem 2rem;
+  }
+}
+
+.loadingSkeleton {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.skeletonTitle {
+  height: 2rem;
+  background: #d1d5db;
+  border-radius: 0.5rem;
+  width: 33.333333%;
+  margin: 0 auto 2rem;
+}
+
+.skeletonContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.skeletonLine {
+  height: 1rem;
+  background: #d1d5db;
+  border-radius: 0.5rem;
+}
+
+.skeletonLineShort {
+  width: 83.333333%;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
